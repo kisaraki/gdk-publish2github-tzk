@@ -1,0 +1,4 @@
+interface:
+  display_name: "Publish to GitHub Safely"
+  short_description: "Confirm target, front-load choices, then publish safely"
+  default_prompt: "Use $publish-to-github to confirm the target repository first, collect mainline choices up front, preflight safely, request one exact publish authorization, and complete verified GitHub publishing with minimal interruption."

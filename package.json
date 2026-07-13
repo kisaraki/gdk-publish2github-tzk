@@ -1,0 +1,17 @@
+{
+  "name": "gdk-publish2github-tzk",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Standalone Codex skill project for safely publishing local Git repositories to GitHub.",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/check-skill.mjs",
+    "lint": "npm run validate",
+    "test": "npm run validate",
+    "build": "npm run validate",
+    "start": "npm run validate -- --summary"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
